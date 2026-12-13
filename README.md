@@ -1,5 +1,7 @@
 # Chest X-ray Image Classification | DenseNet121
 
+**[Open the interactive dashboard](https://ndautukwabala-lab.github.io/africa-infrastructure-intelligence/projects/xray-classification/)** · A live browser demo.
+
 An educational transfer-learning project using the public [Kaggle Chest X-Ray Images dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia). It classifies dataset labels, not patients. **Not clinically validated and not for diagnosis, triage or treatment decisions.**
 
 [Open the notebook](CNN_Pnuemonia.ipynb) · [Confusion matrix](confusion_matrix.png) · [Training accuracy](train_accuracy.png) · [Training loss](train_loss.png)
